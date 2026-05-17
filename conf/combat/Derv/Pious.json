@@ -1,0 +1,37 @@
+﻿{
+	"enabled": true,
+	"skills": {
+		"1": {
+			"type": "preparation",
+			"gates": ""
+		},
+		"2": {
+			"type": "damage",
+			"gates": "Combo(1,100)\nCooldown(4000)"
+		},
+		"3": {
+			"type": "damage",
+			"gates": "Combo(1,1000)\nCooldown(10000)"
+		},
+		"4": {
+			"type": "damage",
+			"gates": "Combo(1,1000)\nCooldown(7000)"
+		},
+		"5": {
+			"type": "damage",
+			"gates": "Combo(1,1000)\nCooldown(5000)"
+		},
+		"6": {
+			"type": "none",
+			"gates": ""
+		},
+		"7": {
+			"type": "preparation",
+			"gates": "Combo(1,10)"
+		},
+		"8": {
+			"type": "preparation",
+			"gates": "Cooldown(45000)"
+		}
+	}
+}
